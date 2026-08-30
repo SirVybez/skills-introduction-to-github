@@ -35,3 +35,12 @@
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+# Local build environments and trailer render scratch files #
+#############################################################
+.venv/
+__pycache__/
+*.py[cod]
+trailer/.work/
+trailer/.qa/
+trailer/contact-sheet.jpg
